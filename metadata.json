@@ -1,0 +1,6 @@
+{
+  "name": "R ASTRA 6.3",
+  "description": "Global AI assistant by RR Brand Private Limited featuring advanced reasoning, real-time voice chat, image generation, document analysis, and cloud-synced conversations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
